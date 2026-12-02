@@ -16,6 +16,8 @@ Output is in English and Bahasa Melayu.
   `pl-bm` (Bahasa Melayu Content file), `pl-lint` (house rules), `pl-render` (PDF, PNG, newsletter HTML),
   `pl-classify` (productivity test: Claude answers fact questions F1–F6, `classify.py` decides the labels).
 - Never label initiatives (counted, Tier, Grade, Evidence type) by judgement: use `pl-classify`.
+- `.claude/skills/` and `.claude/agents/` also hold general ECC skills and agents (see `.claude/ECC-INSTALL.md`).
+  For any Productivity Lens work, the `pl-*` skills always win over an ECC skill that looks similar.
 - `private/` is git-ignored: Drive copies and real gold sets live there, never in commits.
 - `inbox/`, `ledger/`, `data/`, `content/en|bm/`, `output/`, `templates/`, `scripts/`, `docs/` – workflow folders.
 - `site/index.html` – the live Productivity Lens website (Home, Stories, Ideas library,
