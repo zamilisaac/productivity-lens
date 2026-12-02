@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://productivitylens.pages.dev/sitemap.xml
+# Site is noindex while content is draft (see <meta name="robots"> in index.html).
+# At launch, remove the noindex tag and uncomment the line below.
+# Sitemap: https://productivitylens.pages.dev/sitemap.xml
