@@ -93,6 +93,7 @@ Folder "Productivity Lens" (Drive connector):
 - `04_Spotlights/` – spotlight PDFs (EN/BM, `_vN` = later version), `Snapshots/`, `Newsletter/` HTML
 - `05_Editions/`, `06_Distribution/`, `07_Templates/`
 Spotlights are still **Draft** in the Review sheet; the website carries the user's own banner "Prototype. Draft content, not yet reviewed". Do not remove that banner or add new company content to `site/` unless the user asks.
+The site is also `noindex` (meta tag in `site/index.html`, Sitemap line commented out in `site/robots.txt`), chosen by the user on 2 Dec 2026 to keep drafts out of Google. Remove both only when the user says the spotlights are reviewed and ready to go public.
 
 ## Cloudflare Pages (connected 2026-11-14)
 - Live site: https://productivitylens.pages.dev/ – Cloudflare Pages project `productivitylens`, connected to this
