@@ -35,6 +35,9 @@ Output is in English and Bahasa Melayu.
 - Companies re-done under Playbook v1.12 are applied to the website as one data block per company, placed just
   before `function route(){` in `site/index.html`, built from the approved Content / Content_BM files
   (done: Dutch Lady 3026 Content_v6, Farm Fresh 5306 Content_v7). Stories may have 0–3 lessons (R045).
+- Retail stories (MR DIY, Eco-Shop, 99 Speed Mart, AEON 6599, MyNews 5275) live in the `RAW` array (same shape as 99 Speed Mart),
+  with `EVID`/`CALCW`/`PROG` lines after `PROG["99-speed-mart"]` and not-counted names in `NC12`. AEON and MyNews added 2026-12-02
+  (user approved all decisions). Retail has five companies but the frontier stays pending until 20 company-years (FY2022–FY2026).
 - Rendering in cloud sessions: `export PL_CHROMIUM=/opt/pw-browsers/chromium` before `pl-render` scripts.
 - `scripts/requirements.txt` – Python dependencies (kept out of the repo root so Cloudflare Pages does not try to install them) (`python -m playwright install chromium` for rendering).
 
