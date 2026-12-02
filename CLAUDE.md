@@ -19,7 +19,9 @@ Output is in English and Bahasa Melayu.
 - `.claude/agents/` – four project agents that drive the skills for a new sector or company, run in order, one company at a time:
   `pl-report-trimmer` (PREP, PageMap) → `pl-data-extractor` (EXTRACT, labels via `pl-classify`) → `pl-number-checker`
   (independent audit, report only) → `pl-site-updater` (adds the approved story to `site/index.html`, preview first).
-  Stop after the checker so the user can review. ECC plugin (`ecc@ecc`) is enabled in `.claude/settings.json` with hooks off.
+  Stop after the checker so the user can review.
+- `.claude/skills/` and `.claude/agents/` also hold general ECC skills and agents, copied in (not the `ecc@ecc` plugin), hooks off
+  (see `.claude/ECC-INSTALL.md`). For any Productivity Lens work, the `pl-*` skills and agents always win over a similar ECC one.
 - `private/` is git-ignored: Drive copies and real gold sets live there, never in commits.
 - `inbox/`, `ledger/`, `data/`, `content/en|bm/`, `output/`, `templates/`, `scripts/`, `docs/` – workflow folders.
 - `site/index.html` – the live Productivity Lens website (Home, Stories, Ideas library,
