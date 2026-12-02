@@ -60,6 +60,7 @@ button{font:inherit;color:inherit}
 .brand .bar{width:1px;height:28px;background:var(--dash)}
 .nav{display:flex;gap:6px;margin:0 auto;flex-wrap:wrap;background:rgba(255,255,255,.55);border:1px solid var(--hair);border-radius:999px;padding:5px}
 .nav a{font-size:14px;font-weight:500;display:flex;align-items:center;gap:8px;color:var(--muted);padding:8px 16px;border-radius:999px;transition:color .3s,background .3s}
+.nav a{white-space:nowrap}@media (min-width:1240px){.nav{flex-wrap:nowrap;gap:2px}.nav a{padding:8px 11px}}
 .nav a:hover{color:var(--ink)}
 .nav a[aria-current="page"]{color:var(--ink);background:var(--panel);box-shadow:0 1px 2px rgba(11,11,15,.08)}
 .nav a[aria-current="page"]::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--violet)}
@@ -712,7 +713,7 @@ details.fullmethod{margin-top:40px}
   <h2>How we check</h2>
   <p class="pr-lede">Every number comes from a company&rsquo;s own annual or sustainability report and is quoted word for word with its printed page number. Productivity initiatives are separated from sustainability, hiring and revenue news by a fixed test, applied the same way for every company. Distance to Frontier compares a company with the level reached by the strongest similar companies on Bursa Malaysia. It is never a named company, and it is not a ranking.</p>
 
-  <p class="pr-lede"><a href="#stories">Stories</a> &middot; <a href="#initiatives">Ideas library</a> &middot; <a href="#frontier">Distance to Frontier</a> &middot; <a href="#how-it-works">How we check</a></p>
+  <p class="pr-lede"><a href="/news/">Weekly News</a> &middot; <a href="/data-watch/">Data Watch</a> &middot; <a href="#stories">Stories</a> &middot; <a href="#initiatives">Ideas library</a> &middot; <a href="#frontier">Distance to Frontier</a> &middot; <a href="#how-it-works">How we check</a></p>
 </div>
 </main>
 <footer id="foot"></footer>
@@ -2203,7 +2204,7 @@ function footer(){
   let pix="";for(let i=0;i<34;i++){pix+=`<i style="background:${r()<.45?"#fff":(r()<.2?"#A26BF7":"transparent")}"></i>`;}
   return `<div><div class="flogo"><svg class="mark" style="width:44px;height:44px" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0B0B0F"/><circle cx="32" cy="32" r="17" fill="none" stroke="#D6F22E" stroke-width="5"/><circle cx="32" cy="32" r="7" fill="#A26BF7"/></svg><span>Productivity Lens</span></div><p class="small">${d.footText}</p>
      <h3 style="margin-top:34px">${d.quick}</h3>
-     <div class="links">${NAV[lang].items.map((l,i)=>`<a href="#${["","stories","initiatives","frontier","how-it-works"][i]}">${l}</a>`).join("")}${COMPANIES.map(c=>`<a href="#${c.slug}">${esc(c.short)}</a>`).join("")}<a href="#privacy">${NL[lang].privacy}</a><a href="#unsubscribe">${NL[lang].unsub}</a></div></div>
+     <div class="links">${NAV[lang].items.map((l,i)=>`<a href="#${["","stories","initiatives","frontier","how-it-works"][i]}">${l}</a>`).join("")}${COMPANIES.map(c=>`<a href="#${c.slug}">${esc(c.short)}</a>`).join("")}${HUBNAV[lang].map(([u,l])=>`<a href="${u}">${l}</a>`).join("")}<a href="#privacy">${NL[lang].privacy}</a><a href="#unsubscribe">${NL[lang].unsub}</a></div></div>
    <div><h3 style="max-width:26ch">${d.footH}</h3><a class="pill lime" href="#subscribe">${NL[lang].h} ${ARROW}</a>
      <p class="small" style="margin-top:34px">${u.foot}</p><div class="pix" aria-hidden="true">${pix}</div></div>
    <div class="wordmark" aria-hidden="true">Productivity <span>Lens</span></div>`;
@@ -2307,6 +2308,8 @@ function viewPrivacy(){const P=PRIV[lang];
 {const c=COMPANIES.find(x=>x.slug==="dutch-lady");if(c){const s0=c.snapshot[0];c.cardStat={big:s0.v,label:{en:`Value added per employee, ${s0.cs} vs FY2024`,bm:`Nilai ditambah bagi setiap pekerja, ${s0.cs} berbanding FY2024`}};}}
 {const c=COMPANIES.find(x=>x.slug==="mynews");if(c)c.cardStat={big:"RM1.98",label:{en:"Value added per RM1 staff cost, +2.3% vs FY2024",bm:"Nilai ditambah bagi setiap RM1 kos kakitangan, +2.3% berbanding FY2024"}};}
 {const c=COMPANIES.find(x=>x.slug==="mr-diy");if(c)c.cardStat={big:"RM107,880",label:{en:"Value added per employee, +6.7% vs FY2024",bm:"Nilai ditambah bagi setiap pekerja, +6.7% berbanding FY2024"}};}
+/* Weekly News and Data Watch are static pages built by scripts/build_hub.py */
+const HUBNAV={en:[["/news/","News"],["/data-watch/","Data Watch"]],bm:[["/news/","Berita"],["/data-watch/","Pantau Data"]]};
 function route(){
   const h=(location.hash||"").replace("#","").replace(/^benchmark$/,"frontier"),u=UI[lang],n=NAV[lang];
   document.documentElement.lang=lang==="bm"?"ms":"en";
@@ -2314,9 +2317,9 @@ function route(){
   const co=COMPANIES.find(c=>c.slug===h);
   const act=co?"stories":keys.includes(h)?h:"";
   const links=keys.map((k,i)=>[k,n.items[i]]);
-  document.getElementById("nav").innerHTML=links.map(([k,l])=>`<a href="#${k}" ${k===act?'aria-current="page"':""}>${l}</a>`).join("");
+  document.getElementById("nav").innerHTML=links.map(([k,l])=>`<a href="#${k}" ${k===act?'aria-current="page"':""}>${l}</a>`).join("")+HUBNAV[lang].map(([u,l])=>`<a href="${u}">${l}</a>`).join("");
   document.getElementById("menuSheet").innerHTML=`<div class="sh"><a class="brand" href="#" aria-label="Productivity Lens, home">${document.querySelector(".top .brand").innerHTML}</a>><button type="button" class="iconbtn menubtn" id="menuClose" style="display:grid">${n.close}</button></div>
-    ${links.map(([k,l])=>`<a class="big" href="#${k}" ${k===act?'aria-current="page"':""}>${l}<span>${ARROW}</span></a>`).join("")}
+    ${links.map(([k,l])=>`<a class="big" href="#${k}" ${k===act?'aria-current="page"':""}>${l}<span>${ARROW}</span></a>`).join("")}${HUBNAV[lang].map(([u,l])=>`<a class="big" href="${u}">${l}<span>${ARROW}</span></a>`).join("")}
     <div class="lang" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="${lang==="en"}">EN</button><button type="button" data-lang="bm" aria-pressed="${lang==="bm"}">BM</button></div>`;
   document.getElementById("menuLbl").textContent=n.menu;
   document.getElementById("searchBtn").setAttribute("aria-label",n.search);
