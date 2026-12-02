@@ -7,7 +7,7 @@ The ECC plugin cannot leave out single skills, so instead of enabling `ecc@ecc` 
 the skills and agents are copied into this project:
 
 - `.claude/skills/` : 324 ECC skills (next to the 7 `pl-*` skills)
-- `.claude/agents/` : 71 ECC agents
+- `.claude/agents/` : 71 ECC agents (next to the 4 `pl-*` agents)
 
 The `ecc@ecc` plugin entry was removed from `.claude/settings.json`, so nothing is loaded twice
 and the skipped skills do not come back. ECC commands, rules and hooks are not installed.
