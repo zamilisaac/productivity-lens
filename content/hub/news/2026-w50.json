@@ -1,0 +1,88 @@
+{
+  "id": "2026-w50",
+  "date": "2026-12-07",
+  "label": {"en": "Week 50, 2026", "bm": "Minggu 50, 2026"},
+  "title": {"en": "More jobs ahead, but one worker in seven may miss the training", "bm": "Lebih banyak pekerjaan, tetapi satu daripada tujuh pekerja mungkin terlepas latihan"},
+  "intro": {
+    "en": "Five things worth knowing this week: a new global outlook on jobs and skills, the OECD's view of where the economy is heading, a warning that faster AI tasks do not always mean a faster business, a weak quarter for Canada, and Malaysian SMEs finishing a productivity programme.",
+    "bm": "Lima perkara penting minggu ini: tinjauan global baru tentang pekerjaan dan kemahiran, pandangan OECD tentang hala tuju ekonomi, amaran bahawa tugas AI yang lebih cepat tidak semestinya menjadikan perniagaan lebih cepat, suku tahun yang lemah bagi Kanada, dan PKS Malaysia yang menamatkan program produktiviti."
+  },
+  "items": [
+    {
+      "tag": {"en": "Skills and training", "bm": "Kemahiran dan latihan"},
+      "title": {"en": "WEF: 89 million more jobs by 2032, but training is falling behind", "bm": "WEF: 89 juta lagi pekerjaan menjelang 2032, tetapi latihan ketinggalan"},
+      "summary": {
+        "en": "The World Economic Forum's Future of Jobs Report 2027, based on a survey of more than 1,500 employers, expects 217 million jobs to be created and 128 million lost by 2032, a net gain of 89 million. Employers think 64 in every 100 workers will need training, yet 14 of them are unlikely to get it, up from 11 in the last edition. About 40% of core skills are expected to change, and AI literacy now tops the list.",
+        "bm": "Laporan Future of Jobs 2027 oleh World Economic Forum, berdasarkan tinjauan lebih 1,500 majikan, menjangka 217 juta pekerjaan dicipta dan 128 juta hilang menjelang 2032, iaitu tambahan bersih 89 juta. Majikan menganggarkan 64 daripada setiap 100 pekerja perlu dilatih, tetapi 14 daripadanya mungkin tidak akan mendapat latihan itu, naik daripada 11 dalam edisi lepas. Kira-kira 40% kemahiran teras dijangka berubah, dan celik AI kini berada di tempat teratas."
+      },
+      "why": {
+        "en": "Plan training for the roles you will need, not only the ones you have. Over half of employers expect training to take six months or more to pay off, so start early.",
+        "bm": "Rancang latihan untuk jawatan yang anda perlukan nanti, bukan hanya yang ada sekarang. Lebih separuh majikan menjangka latihan ambil sekurang-kurangnya enam bulan untuk membuahkan hasil, jadi mulakan awal."
+      },
+      "source": "World Economic Forum",
+      "source_date": "2026-12-03",
+      "url": "https://www.weforum.org/media/future-of-jobs-report-2027-89-million-net-new-jobs-2032"
+    },
+    {
+      "tag": {"en": "Global outlook", "bm": "Tinjauan global"},
+      "title": {"en": "OECD lifts its growth forecasts, with AI investment doing much of the work", "bm": "OECD naikkan unjuran pertumbuhan, didorong banyak oleh pelaburan AI"},
+      "summary": {
+        "en": "The OECD now expects the world economy to grow 3.2% in 2026 and 3.3% in both 2027 and 2028, higher than its September view, helped by strong AI-related investment and trade. It warns that the buffers which softened this year's energy shock, such as household savings and energy stocks, are running down. Growth could beat the forecast if AI lifts productivity by more than the 0.2% to 0.6% now assumed.",
+        "bm": "OECD kini menjangka ekonomi dunia berkembang 3.2% pada 2026 dan 3.3% pada 2027 dan 2028, lebih tinggi daripada unjurannya pada September, dibantu pelaburan dan perdagangan berkaitan AI yang kukuh. Ia memberi amaran bahawa penampan yang meredakan kejutan tenaga tahun ini, seperti simpanan isi rumah dan stok tenaga, semakin berkurang. Pertumbuhan boleh melebihi unjuran jika AI menaikkan produktiviti lebih daripada 0.2% hingga 0.6% yang diandaikan sekarang."
+      },
+      "why": {
+        "en": "Demand looks steady for now, but the cushion is thin. A good time to fix costs and processes while orders are still coming in.",
+        "bm": "Permintaan nampak stabil buat masa ini, tetapi penampannya nipis. Masa yang baik untuk betulkan kos dan proses ketika pesanan masih masuk."
+      },
+      "source": "The Edge Malaysia, on the OECD Economic Outlook",
+      "source_date": "2026-12-04",
+      "url": "https://theedgemalaysia.com/node/828521"
+    },
+    {
+      "tag": {"en": "AI at work", "bm": "AI di tempat kerja"},
+      "title": {"en": "Microsoft economist: judge AI by the whole workflow, not the single task", "bm": "Ahli ekonomi Microsoft: nilai AI ikut keseluruhan aliran kerja, bukan satu tugas"},
+      "summary": {
+        "en": "Frank Nagle, chief AI economist at Microsoft's AI Economy Institute, summed up a meeting of researchers from 15 universities and institutions. Their main point is that firms gain most when they redesign workflows, roles and incentives, not when they simply add AI to old work. Faster output can push review and rework onto other teams, and automating entry-level work can remove the practice that builds future experts. Microsoft sells AI tools, so weigh it as an informed view, not neutral research.",
+        "bm": "Frank Nagle, ketua ahli ekonomi AI di AI Economy Institute Microsoft, merumuskan perbincangan penyelidik dari 15 universiti dan institusi. Mesej utamanya ialah firma mendapat paling banyak manfaat apabila mereka mereka semula aliran kerja, peranan dan insentif, bukan sekadar menambah AI pada kerja lama. Output yang lebih cepat boleh memindahkan kerja semakan dan pembetulan kepada pasukan lain, dan mengautomasikan kerja peringkat permulaan boleh menghilangkan latihan yang membentuk pakar masa depan. Microsoft menjual alat AI, jadi anggap ini pandangan berpengetahuan, bukan kajian neutral."
+      },
+      "why": {
+        "en": "Measure useful output at the end of the process, including the time spent checking AI work. Keep real learning tasks for your junior staff.",
+        "bm": "Ukur output berguna di hujung proses, termasuk masa untuk menyemak hasil AI. Kekalkan tugas pembelajaran sebenar untuk staf junior."
+      },
+      "source": "Microsoft On the Issues (company blog)",
+      "source_date": "2026-11-30",
+      "url": "https://blogs.microsoft.com/on-the-issues/2026/11/30/beyond-adoption-how-organizations-shape-ais-effects-on-work/"
+    },
+    {
+      "tag": {"en": "Canada", "bm": "Kanada"},
+      "title": {"en": "Canada's productivity slips as hours grow faster than output", "bm": "Produktiviti Kanada menurun apabila jam kerja naik lebih cepat daripada output"},
+      "summary": {
+        "en": "Canada's business-sector labour productivity fell at a 2.4% annual rate in the third quarter of 2026, according to Statistics Canada figures reported by Nova Scotia's finance department. Hours worked rose 5.0% while output grew only 2.4%. Unit labour costs rose 3.5%. This came after a revised 4.7% gain in the second quarter.",
+        "bm": "Produktiviti buruh sektor perniagaan Kanada turun pada kadar tahunan 2.4% pada suku ketiga 2026, menurut angka Statistics Canada yang dilaporkan oleh jabatan kewangan Nova Scotia. Jam bekerja naik 5.0% manakala output hanya naik 2.4%. Kos buruh seunit naik 3.5%. Ini berlaku selepas kenaikan 4.7% (disemak) pada suku kedua."
+      },
+      "why": {
+        "en": "Adding hours is the quick way to meet demand, but it raises cost per unit. Check whether your extra hours are buying extra output.",
+        "bm": "Tambah jam kerja ialah cara cepat untuk penuhi permintaan, tetapi ia menaikkan kos seunit. Semak sama ada jam tambahan anda benar-benar menghasilkan output tambahan."
+      },
+      "source": "Nova Scotia Finance and Treasury Board, citing Statistics Canada",
+      "source_date": "2026-12-03",
+      "url": "https://novascotia.ca/finance/statistics/news.asp?id=22548"
+    },
+    {
+      "tag": {"en": "Malaysia", "bm": "Malaysia"},
+      "title": {"en": "100 Malaysian SMEs complete MPC's productivity programme", "bm": "100 PKS Malaysia tamatkan program produktiviti MPC"},
+      "summary": {
+        "en": "The Malaysia Productivity Corporation recognised 100 SMEs that finished its Productivity Transformation Programme this year, out of a target of 200 manufacturing and related service firms, and 30 projects were presented. MPC chairman Datuk Kamaruzzaman Johari urged firms to link productivity gains to better pay and career growth for workers. Malaysia aims for 3.6% average yearly labour productivity growth from 2026 to 2030.",
+        "bm": "Perbadanan Produktiviti Malaysia mengiktiraf 100 PKS yang menamatkan Program Transformasi Produktiviti tahun ini, daripada sasaran 200 firma pembuatan dan perkhidmatan berkaitan, dan 30 projek telah dibentangkan. Pengerusi MPC, Datuk Kamaruzzaman Johari, menggesa firma mengaitkan hasil produktiviti dengan gaji dan peluang kerjaya yang lebih baik untuk pekerja. Malaysia menyasarkan purata pertumbuhan produktiviti buruh 3.6% setahun dari 2026 hingga 2030."
+      },
+      "why": {
+        "en": "Sharing gains with staff is how productivity projects stick. Tell workers up front how better results will show up in their pay or careers.",
+        "bm": "Berkongsi hasil dengan staf ialah cara projek produktiviti kekal. Beritahu pekerja dari awal bagaimana hasil yang lebih baik akan dicerminkan dalam gaji atau kerjaya mereka."
+      },
+      "source": "New Straits Times",
+      "source_date": "2026-12-01",
+      "url": "https://www.nst.com.my/business/corporate/2026/12/1589900/mpc-link-productivity-gains-better-pay-and-career-growth",
+      "lens": {"href": "/#initiatives", "label": {"en": "Ideas library: what Malaysian companies changed", "bm": "Pustaka idea: apa yang diubah syarikat Malaysia"}}
+    }
+  ]
+}
