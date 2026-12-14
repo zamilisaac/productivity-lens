@@ -1,0 +1,89 @@
+{
+  "id": "2026-w49",
+  "date": "2026-12-02",
+  "label": {"en": "Week 49, 2026", "bm": "Minggu 49, 2026"},
+  "title": {"en": "AI pays off when workers help redesign the job", "bm": "AI lebih berbaloi bila pekerja turut mereka semula kerja"},
+  "intro": {
+    "en": "Five things worth knowing from the last few weeks: what surveys say about AI at work, fresh productivity numbers from the US and Malaysia, and a reminder from the ILO that better jobs matter as much as more jobs.",
+    "bm": "Lima perkara penting dari beberapa minggu lepas: apa kata tinjauan tentang AI di tempat kerja, angka produktiviti terbaru dari Amerika Syarikat dan Malaysia, dan peringatan ILO bahawa pekerjaan yang lebih baik sama penting dengan pekerjaan yang lebih banyak."
+  },
+  "items": [
+    {
+      "tag": {"en": "AI at work", "bm": "AI di tempat kerja"},
+      "title": {"en": "AI saves more time when people help redesign the work", "bm": "AI jimat lebih banyak masa bila pekerja turut mereka semula kerja"},
+      "summary": {
+        "en": "A global Adecco Group survey of 40,500 workers in 36 countries found that people using AI built into their daily workflow save 20% more time each day. Of workers who took part in redesigning their jobs, 96% were willing to adapt, against 29% of those left out. Use of AI agents at work rose to 74%, yet the share getting AI training fell from 77% to 67%.",
+        "bm": "Tinjauan global Adecco Group ke atas 40,500 pekerja di 36 negara mendapati mereka yang guna AI dalam aliran kerja harian menjimatkan 20% lebih masa sehari. Antara pekerja yang terlibat mereka semula tugas mereka, 96% sanggup menyesuaikan diri, berbanding 29% bagi yang tidak dilibatkan. Penggunaan ejen AI di tempat kerja naik ke 74%, tetapi bahagian yang menerima latihan AI turun dari 77% ke 67%."
+      },
+      "why": {
+        "en": "Buying the tool is the easy part. Ask the people who do the work where AI should fit, and keep training going.",
+        "bm": "Membeli alat itu mudah. Tanya orang yang buat kerja di mana AI patut digunakan, dan teruskan latihan."
+      },
+      "source": "The Adecco Group (press release)",
+      "source_date": "2026-11-19",
+      "url": "https://www.globenewswire.com/news-release/2026/11/19/3406312/0/en/the-adecco-group-global-study-ai-delivers-more-value-when-people-are-involved-in-work-redesign.html",
+      "lens": {"href": "/#initiatives", "label": {"en": "Ideas library: workforce moves by Malaysian companies", "bm": "Pustaka idea: langkah tenaga kerja syarikat Malaysia"}}
+    },
+    {
+      "tag": {"en": "Frontline work", "bm": "Pekerja barisan hadapan"},
+      "title": {"en": "Half of frontline workers say missing information slows them down", "bm": "Separuh pekerja barisan hadapan kata maklumat yang tiada melambatkan kerja"},
+      "summary": {
+        "en": "In a study Forrester carried out for Staffbase, 48% of frontline workers and managers said gaps in information reduced their productivity, 44% said gaps raised the risk of errors or missed deadlines, and only 23% felt fully supported by their tools. The study was paid for by a vendor of workplace apps, so read it as a signal, not a census.",
+        "bm": "Dalam kajian Forrester untuk Staffbase, 48% pekerja dan pengurus barisan hadapan berkata jurang maklumat menurunkan produktiviti mereka, 44% berkata ia menambah risiko kesilapan atau terlepas tarikh akhir, dan hanya 23% rasa alat kerja mereka benar-benar membantu. Kajian ini dibiayai oleh syarikat aplikasi tempat kerja, jadi anggap ia sebagai petunjuk, bukan banci."
+      },
+      "why": {
+        "en": "Before adding new software, check what your shop-floor and store staff cannot find today.",
+        "bm": "Sebelum tambah perisian baru, semak maklumat apa yang staf kilang dan kedai tidak dapat cari hari ini."
+      },
+      "source": "Staffbase / Forrester (press release)",
+      "source_date": "2026-11-18",
+      "url": "https://www.globenewswire.com/news-release/2026/11/18/3405972/0/en/the-ai-paradox-48-of-operational-workers-see-their-productivity-hindered-by-a-lack-of-information.html"
+    },
+    {
+      "tag": {"en": "United States", "bm": "Amerika Syarikat"},
+      "title": {"en": "US productivity grows 3.6% while labour's share hits a record low", "bm": "Produktiviti AS naik 3.6% ketika bahagian buruh jatuh ke paras terendah"},
+      "summary": {
+        "en": "US nonfarm business productivity rose at a 3.6% annual rate in the third quarter of 2026, as output grew 3.7% and hours worked barely moved. Unit labour costs fell 0.7%. The labour share of output was 53.0%, the lowest since the series began in 1947. A revised estimate is due on 8 December.",
+        "bm": "Produktiviti sektor perniagaan bukan ladang AS naik pada kadar tahunan 3.6% pada suku ketiga 2026, apabila output naik 3.7% dan jam bekerja hampir tidak berubah. Kos buruh seunit turun 0.7%. Bahagian buruh dalam output ialah 53.0%, paling rendah sejak siri ini bermula pada 1947. Anggaran semakan dijangka pada 8 Disember."
+      },
+      "why": {
+        "en": "Output is rising faster than hours, but workers' share is shrinking. Expect more debate on how productivity gains are shared.",
+        "bm": "Output naik lebih cepat daripada jam kerja, tetapi bahagian pekerja mengecil. Jangka lebih banyak perbahasan tentang cara hasil produktiviti dikongsi."
+      },
+      "source": "US Bureau of Labor Statistics",
+      "source_date": "2026-11-05",
+      "url": "https://www.bls.gov/news.release/prod2.nr0.htm"
+    },
+    {
+      "tag": {"en": "Malaysia", "bm": "Malaysia"},
+      "title": {"en": "Malaysia's productivity per hour up 4.4%, led by factories", "bm": "Produktiviti sejam Malaysia naik 4.4%, diterajui kilang"},
+      "summary": {
+        "en": "Malaysia's value added per hour worked rose 4.4% year on year to RM48.20 in the third quarter of 2026, according to the Department of Statistics. Manufacturing led with 6.9%, followed by construction (6.4%) and services (4.2%), while mining fell 5.0%. Employment grew 1.2% to 16.8 million.",
+        "bm": "Nilai ditambah sejam bekerja Malaysia naik 4.4% tahun ke tahun kepada RM48.20 pada suku ketiga 2026, menurut Jabatan Perangkaan. Pembuatan mendahului dengan 6.9%, diikuti pembinaan (6.4%) dan perkhidmatan (4.2%), manakala perlombongan turun 5.0%. Guna tenaga naik 1.2% kepada 16.8 juta."
+      },
+      "why": {
+        "en": "Factories are pulling ahead of services. Our Productivity Lens stories show what listed Malaysian manufacturers and retailers actually changed.",
+        "bm": "Kilang mendahului perkhidmatan. Kisah Productivity Lens kami menunjukkan apa yang benar-benar diubah oleh pengilang dan peruncit tersenarai Malaysia."
+      },
+      "source": "BERNAMA, citing DOSM",
+      "source_date": "2026-11-24",
+      "url": "https://www.bernama.com/en/general/news.php?id=2638663",
+      "lens": {"href": "/#stories", "label": {"en": "Productivity Lens: Malaysian company stories", "bm": "Productivity Lens: kisah syarikat Malaysia"}}
+    },
+    {
+      "tag": {"en": "Jobs and pay", "bm": "Pekerjaan dan gaji"},
+      "title": {"en": "ILO: better-paying jobs are what make poverty gains last", "bm": "ILO: pekerjaan bergaji lebih baik yang mengekalkan kejayaan kurangkan kemiskinan"},
+      "summary": {
+        "en": "Writing about the Philippines, where poverty fell to 9.7% in 2025 from 15.5% in 2023, the ILO's Khalid Hassan argued that the gains will only hold if more people move into better-paid, more productive work.",
+        "bm": "Menulis tentang Filipina, di mana kemiskinan turun kepada 9.7% pada 2025 daripada 15.5% pada 2023, Khalid Hassan dari ILO berhujah bahawa kejayaan itu hanya akan kekal jika lebih ramai berpindah ke pekerjaan bergaji lebih baik dan lebih produktif."
+      },
+      "why": {
+        "en": "Productivity is how wages rise without prices rising with them. That link is the policy case for everything in this digest.",
+        "bm": "Produktiviti ialah cara gaji naik tanpa harga ikut naik. Kaitan inilah asas dasar bagi semua perkara dalam ringkasan ini."
+      },
+      "source": "Context.ph",
+      "source_date": "2026-11-30",
+      "url": "https://context.ph/2026/11/30/ilo-urges-better-paying-jobs-to-make-poverty-gains-last/"
+    }
+  ]
+}
