@@ -125,3 +125,13 @@ The site is also `noindex` (meta tag in `site/index.html`, Sitemap line commente
 
 **Hook generated:** 2026-11-23 07:16:28 UTC
 <!-- post-compact-recovery-end -->
+
+## Weekly News and Data Watch (2026-12-02)
+- The user wants the site to grow into a global productivity hub (global audience, EN first, BM toggle), with Productivity Lens
+  as one tool inside it. Hub name is a placeholder (`BRAND` in `scripts/build_hub.py`) until the user picks one.
+- Content lives in `content/hub/news/<YYYY-wNN>.json` (5 items: tag, title, summary, why, source, url, optional `lens` link) and
+  `content/hub/data-watch/<YYYY-MM>.json` (official releases with figures, `coming`, `also`). Run `python scripts/build_hub.py`
+  to write `site/news/` and `site/data-watch/` (static pages with real URLs, `noindex` like the rest of the site).
+- Rules: summaries in our own words, never copied; every item links its source; figures exactly as the source publishes them;
+  flag vendor-paid studies; Data Watch is official statistics only (OECD, ILO, APO, national statistics offices, World Bank, MPC).
+- Main site links: `HUBNAV` (header, menu, footer) and the prerender links in `site/index.html`.
