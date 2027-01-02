@@ -1,0 +1,88 @@
+{
+  "id": "2026-w51",
+  "date": "2026-12-14",
+  "label": {"en": "Week 51, 2026", "bm": "Minggu 51, 2026"},
+  "title": {"en": "AI saves time, but checking its work eats much of the gain", "bm": "AI menjimatkan masa, tetapi menyemak hasilnya menelan banyak daripada manfaat itu"},
+  "intro": {
+    "en": "Five things worth knowing this week: US productivity revised up sharply while workers' share falls to a record low, two large surveys on who really saves time with AI, UK firms leaning on automation to protect margins, and Malaysia's plan to track productivity as the minimum wage rises.",
+    "bm": "Lima perkara penting minggu ini: produktiviti AS disemak naik dengan ketara ketika bahagian pekerja jatuh ke paras terendah dalam rekod, dua tinjauan besar tentang siapa yang benar-benar jimat masa dengan AI, firma UK bergantung pada automasi untuk melindungi margin, dan rancangan Malaysia memantau produktiviti apabila gaji minimum naik."
+  },
+  "items": [
+    {
+      "tag": {"en": "National data", "bm": "Data negara"},
+      "title": {"en": "US productivity revised up to 4.9%, but workers' share hits a record low", "bm": "Produktiviti AS disemak naik kepada 4.9%, tetapi bahagian pekerja jatuh ke paras terendah"},
+      "summary": {
+        "en": "The US Bureau of Labor Statistics now says nonfarm business productivity grew at a 4.9% annual rate in the third quarter of 2026, up from its first estimate of 3.6%. Output rose 4.9% with no change in hours worked, and unit labour costs fell 2.0%. Real hourly pay rose only 1.0%, and labour's share of income fell to 52.7%, the lowest since the series began in 1947. Manufacturing productivity was revised down to a 0.5% fall.",
+        "bm": "Biro Statistik Buruh AS kini menyatakan produktiviti sektor perniagaan bukan ladang tumbuh pada kadar tahunan 4.9% pada suku ketiga 2026, naik daripada anggaran awal 3.6%. Output naik 4.9% tanpa perubahan jam bekerja, dan kos buruh seunit turun 2.0%. Gaji sejam benar hanya naik 1.0%, dan bahagian buruh dalam pendapatan jatuh kepada 52.7%, paling rendah sejak siri ini bermula pada 1947. Produktiviti pembuatan disemak turun kepada penurunan 0.5%."
+      },
+      "why": {
+        "en": "More output from the same hours is the goal, but staff notice when pay does not follow. Decide early how your team will share in the gains.",
+        "bm": "Lebih banyak output dengan jam yang sama memang matlamatnya, tetapi staf perasan jika gaji tidak ikut naik. Tentukan awal bagaimana pasukan anda akan berkongsi hasilnya."
+      },
+      "source": "US Bureau of Labor Statistics",
+      "source_date": "2026-12-08",
+      "url": "https://www.bls.gov/news.release/archives/prod2_12082026.htm"
+    },
+    {
+      "tag": {"en": "Skills and training", "bm": "Kemahiran dan latihan"},
+      "title": {"en": "Trained workers save more time with AI, a survey of 20,000 Americans finds", "bm": "Pekerja terlatih lebih jimat masa dengan AI, menurut tinjauan 20,000 rakyat Amerika"},
+      "summary": {
+        "en": "Northeastern University's AI and Society survey asked 20,275 US workers about AI use between June and August 2026. 55% did not use AI regularly at work, and just 9% of workers accounted for about half of all hours saved. Among workers who had AI training, 83% saved at least an hour a week, against 67% of those without training. Where nearly all coworkers used AI, 66% said their employer now expects more output.",
+        "bm": "Tinjauan AI and Society oleh Northeastern University bertanya 20,275 pekerja AS tentang penggunaan AI antara Jun dan Ogos 2026. 55% tidak menggunakan AI secara kerap di tempat kerja, dan hanya 9% pekerja menyumbang kira-kira separuh daripada semua jam yang dijimatkan. Dalam kalangan pekerja yang pernah dilatih tentang AI, 83% menjimatkan sekurang-kurangnya sejam seminggu, berbanding 67% bagi yang tidak dilatih. Di tempat hampir semua rakan sekerja menggunakan AI, 66% berkata majikan kini mengharapkan output lebih tinggi."
+      },
+      "why": {
+        "en": "Buying AI licences is not enough. Short, practical training for staff appears to be what turns the tools into saved hours.",
+        "bm": "Membeli lesen AI sahaja tidak cukup. Latihan ringkas dan praktikal untuk staf nampaknya yang menjadikan alat ini benar-benar menjimatkan masa."
+      },
+      "source": "Northeastern Global News",
+      "source_date": "2026-12-08",
+      "url": "https://news.northeastern.edu/2026/12/08/does-ai-save-time-at-work/"
+    },
+    {
+      "tag": {"en": "AI at work", "bm": "AI di tempat kerja"},
+      "title": {"en": "ECB: only about half of euro area AI users say it helps them do more", "bm": "ECB: hanya kira-kira separuh pengguna AI di zon euro berkata ia membantu mereka buat lebih banyak"},
+      "summary": {
+        "en": "A European Central Bank research bulletin, using its Consumer Expectations Survey from mid-2026, found that about 56% of workers who use AI at work say they get more work done and about 47% say quality improved. Just under half saw no gain, most often because checking and fixing AI output takes time or the tools do not suit their tasks. Most workers expect AI to leave pay in their sector unchanged over five years, while about a third expect it to fall.",
+        "bm": "Buletin penyelidikan Bank Pusat Eropah, menggunakan Tinjauan Jangkaan Pengguna pada pertengahan 2026, mendapati kira-kira 56% pekerja yang menggunakan AI di tempat kerja berkata mereka dapat menyiapkan lebih banyak kerja dan kira-kira 47% berkata kualiti bertambah baik. Hampir separuh tidak nampak sebarang manfaat, selalunya kerana menyemak dan membetulkan hasil AI mengambil masa atau alat itu tidak sesuai dengan tugas mereka. Kebanyakan pekerja menjangka AI tidak mengubah gaji dalam sektor mereka dalam lima tahun, manakala kira-kira satu pertiga menjangka gaji turun."
+      },
+      "why": {
+        "en": "Count the time spent checking AI output when you judge a tool. Start with tasks where errors are easy to spot.",
+        "bm": "Kira juga masa untuk menyemak hasil AI apabila menilai sesuatu alat. Mulakan dengan tugas yang kesilapannya mudah dikesan."
+      },
+      "source": "European Central Bank, Research Bulletin No. 150",
+      "source_date": "2026-12-09",
+      "url": "https://www.ecb.europa.eu/press/research-publications/resbull/2026/html/ecb.rb261209~c609eaa618.en.html"
+    },
+    {
+      "tag": {"en": "Management practices", "bm": "Amalan pengurusan"},
+      "title": {"en": "UK firms turn to automation and AI to protect squeezed margins", "bm": "Firma UK beralih kepada automasi dan AI untuk melindungi margin yang tertekan"},
+      "summary": {
+        "en": "The Bank of England's regional agents report that firms are using automation and AI to grow without adding staff, often by not replacing leavers and hiring fewer admin workers. Many contacts are limiting spending to essential replacements and quick-payback efficiency projects. Pay settlements averaged 3.6% in 2026, with early 2027 estimates at 3.2% to 3.6%, while materials costs are rising around 6% to 8%.",
+        "bm": "Ejen serantau Bank of England melaporkan firma menggunakan automasi dan AI untuk berkembang tanpa menambah staf, selalunya dengan tidak menggantikan pekerja yang berhenti dan mengambil lebih sedikit pekerja pentadbiran. Banyak firma mengehadkan perbelanjaan kepada penggantian penting dan projek kecekapan yang cepat pulang modal. Purata kenaikan gaji ialah 3.6% pada 2026, dengan anggaran awal 2027 antara 3.2% hingga 3.6%, manakala kos bahan naik sekitar 6% hingga 8%."
+      },
+      "why": {
+        "en": "When costs rise faster than prices, small efficiency projects with a short payback are the safest bet. List three you could finish within a year.",
+        "bm": "Apabila kos naik lebih cepat daripada harga, projek kecekapan kecil yang cepat pulang modal ialah pilihan paling selamat. Senaraikan tiga yang boleh disiapkan dalam setahun."
+      },
+      "source": "Bank of England, Agents' summary of business conditions",
+      "source_date": "2026-12-11",
+      "url": "https://www.bankofengland.co.uk/agents-summary/2026/december-2026",
+      "lens": {"href": "/#initiatives", "label": {"en": "Ideas library: efficiency moves by Malaysian companies", "bm": "Pustaka idea: langkah kecekapan syarikat Malaysia"}}
+    },
+    {
+      "tag": {"en": "Wages and jobs", "bm": "Gaji dan pekerjaan"},
+      "title": {"en": "Malaysia will track productivity as the minimum wage rises to RM2,000", "bm": "Malaysia akan pantau produktiviti apabila gaji minimum naik kepada RM2,000"},
+      "summary": {
+        "en": "Malaysia's minimum wage rises from RM1,700 to RM2,000 a month in June next year, and the government will watch consumer prices, labour productivity and unemployment to judge the effect. Deputy Human Resources Minister Datuk Khairul Firdaus Akbar Khan told the Dewan Negara that employers are being urged to adopt the Productivity-Linked Wage System, as some fear smaller firms may hire less. The wider targets are a RM3,500 median wage and employee pay at 40% of GDP by 2030.",
+        "bm": "Gaji minimum Malaysia naik daripada RM1,700 kepada RM2,000 sebulan pada Jun tahun depan, dan kerajaan akan memantau harga pengguna, produktiviti buruh dan kadar pengangguran untuk menilai kesannya. Timbalan Menteri Sumber Manusia, Datuk Khairul Firdaus Akbar Khan, memberitahu Dewan Negara bahawa majikan digalakkan menggunakan Sistem Gaji Berasaskan Produktiviti, kerana ada kebimbangan firma kecil akan kurangkan pengambilan pekerja. Sasaran lebih luas ialah gaji median RM3,500 dan pampasan pekerja sebanyak 40% daripada KDNK menjelang 2030."
+      },
+      "why": {
+        "en": "Firms with Malaysian staff have about six months to plan. Linking part of pay to clear output measures can help cover the higher wage bill.",
+        "bm": "Firma yang ada pekerja di Malaysia mempunyai kira-kira enam bulan untuk merancang. Mengaitkan sebahagian gaji dengan ukuran output yang jelas boleh membantu menampung kos gaji yang lebih tinggi."
+      },
+      "source": "BERNAMA",
+      "source_date": "2026-12-07",
+      "url": "https://www.bernama.com/en/general/news.php?id=2644873"
+    }
+  ]
+}

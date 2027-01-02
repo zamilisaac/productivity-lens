@@ -1,0 +1,88 @@
+{
+  "id": "2026-w52",
+  "date": "2026-12-21",
+  "label": {"en": "Week 52, 2026", "bm": "Minggu 52, 2026"},
+  "title": {"en": "Skills, not tools, are where many firms get stuck", "bm": "Kemahiran, bukan alat, ialah tempat banyak firma tersekat"},
+  "intro": {
+    "en": "Five things worth knowing this week: new evidence that AI-heavy industries are pulling ahead on productivity, Malaysian employers struggling to fill key jobs, what graduates earn and where they are underused, the low pay that keeps farm work unproductive, and how many four-day-week firms kept the schedule.",
+    "bm": "Lima perkara penting minggu ini: bukti baharu bahawa industri yang banyak guna AI semakin mendahului dari segi produktiviti, majikan Malaysia sukar mengisi jawatan penting, berapa gaji graduan dan di mana kemahiran mereka tidak digunakan sepenuhnya, gaji rendah yang menyekat produktiviti kerja pertanian, dan berapa ramai firma minggu kerja empat hari yang kekal dengan jadual itu."
+  },
+  "items": [
+    {
+      "tag": {"en": "AI at work", "bm": "AI di tempat kerja"},
+      "title": {"en": "US industries most exposed to AI lift productivity by over 20% since 2022", "bm": "Industri AS yang paling terdedah kepada AI naikkan produktiviti lebih 20% sejak 2022"},
+      "summary": {
+        "en": "Anthropic's Economic Index report, built on US government output and hours data, finds labour productivity in AI-exposed industries is up more than 20% since late 2022, against 3% in less exposed ones. The authors estimate AI has added 0.3 to 1 percentage point a year to US productivity growth since 2025, while real hourly pay has stalled for both groups. A quarter of US firms now report using AI, up from 17% a year earlier. Note that this is Anthropic's own research, and Anthropic sells the Claude AI assistant.",
+        "bm": "Laporan Economic Index oleh Anthropic, berdasarkan data output dan jam bekerja kerajaan AS, mendapati produktiviti buruh dalam industri yang terdedah kepada AI naik lebih 20% sejak akhir 2022, berbanding 3% bagi industri yang kurang terdedah. Penulis menganggarkan AI menambah 0.3 hingga 1 mata peratusan setahun kepada pertumbuhan produktiviti AS sejak 2025, manakala gaji sejam benar tidak bergerak bagi kedua-dua kumpulan. Satu perempat firma AS kini melaporkan menggunakan AI, naik daripada 17% setahun sebelumnya. Perlu diingat, ini kajian Anthropic sendiri, dan Anthropic menjual pembantu AI Claude."
+      },
+      "why": {
+        "en": "The gains are showing up at industry level, but pay has not followed yet. Track output per worker before and after you add AI, so you know what to share with your team.",
+        "bm": "Manfaatnya mula kelihatan di peringkat industri, tetapi gaji belum ikut naik. Ukur output setiap pekerja sebelum dan selepas menggunakan AI, supaya anda tahu apa yang boleh dikongsi dengan pasukan."
+      },
+      "source": "Anthropic, Economic Index report (company research)",
+      "source_date": "2026-12-15",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+    },
+    {
+      "tag": {"en": "Skills and training", "bm": "Kemahiran dan latihan"},
+      "title": {"en": "Seven in ten Malaysian employers with critical vacancies cannot find the skills", "bm": "Tujuh daripada sepuluh majikan Malaysia yang ada kekosongan kritikal tidak menjumpai kemahiran diperlukan"},
+      "summary": {
+        "en": "The Department of Statistics Malaysia's Employment Services Study 2025 found that 20.5% of employers had critical vacancies, and nearly 70% of them struggled to fill these because of a skills shortage or mismatch. The biggest training gaps were in basic programming and automation, where 34.8% of workers said they needed training but only 14.2% had received it, and in e-commerce and digital marketing (33.8% against 21.5%). Only 12.6% had ever used official labour market information.",
+        "bm": "Kajian Perkhidmatan Pekerjaan Malaysia 2025 oleh Jabatan Perangkaan Malaysia mendapati 20.5% majikan mempunyai kekosongan kritikal, dan hampir 70% daripada mereka sukar mengisinya kerana kekurangan atau ketidakpadanan kemahiran. Jurang latihan terbesar ialah dalam pengaturcaraan asas dan automasi, iaitu 34.8% pekerja berkata mereka perlu latihan tetapi hanya 14.2% pernah menerimanya, serta dalam e-dagang dan pemasaran digital (33.8% berbanding 21.5%). Hanya 12.6% pernah menggunakan maklumat pasaran buruh rasmi."
+      },
+      "why": {
+        "en": "If you cannot hire the skills, build them. Short courses in automation and digital selling for current staff fill the gaps employers report most.",
+        "bm": "Jika tidak dapat mengambil pekerja berkemahiran, bina kemahiran itu sendiri. Kursus ringkas dalam automasi dan jualan digital untuk staf sedia ada mengisi jurang yang paling banyak dilaporkan majikan."
+      },
+      "source": "The Star (Bernama), citing the Department of Statistics Malaysia",
+      "source_date": "2026-12-15",
+      "url": "https://www.thestar.com.my/news/nation/2026/12/15/skills-mismatch-hinders-filling-of-critical-vacancies-says-statistics-department",
+      "lens": {"href": "/#initiatives", "label": {"en": "Ideas library: how Malaysian companies train their staff", "bm": "Pustaka idea: cara syarikat Malaysia melatih staf"}}
+    },
+    {
+      "tag": {"en": "National data", "bm": "Data negara"},
+      "title": {"en": "Malaysian graduates' median pay rises 5% to RM4,781, but a third work below their skills", "bm": "Gaji median graduan Malaysia naik 5% kepada RM4,781, tetapi satu pertiga bekerja di bawah tahap kemahiran"},
+      "summary": {
+        "en": "Malaysia had 6.24 million graduates in 2025, and their unemployment rate fell to 3.0% from 3.2%, according to the Department of Statistics Malaysia. Median monthly pay rose 5.0% to RM4,781, with degree holders at RM5,609 and diploma holders at RM3,543. Skill-related underemployment, meaning graduates in jobs below their qualifications, stayed high at 32.1%, and reached 46.3% for diploma holders.",
+        "bm": "Malaysia mempunyai 6.24 juta graduan pada 2025, dan kadar pengangguran mereka turun kepada 3.0% daripada 3.2%, menurut Jabatan Perangkaan Malaysia. Gaji bulanan median naik 5.0% kepada RM4,781, dengan pemegang ijazah pada RM5,609 dan pemegang diploma pada RM3,543. Guna tenaga tidak penuh berkaitan kemahiran, iaitu graduan yang bekerja dalam jawatan di bawah kelayakan mereka, kekal tinggi pada 32.1%, dan mencapai 46.3% bagi pemegang diploma."
+      },
+      "why": {
+        "en": "Many qualified people are doing work below their level. Check whether staff you already employ could take on more skilled tasks before you hire from outside.",
+        "bm": "Ramai yang berkelayakan melakukan kerja di bawah tahap mereka. Semak sama ada staf sedia ada boleh mengambil tugas yang lebih berkemahiran sebelum mengambil pekerja dari luar."
+      },
+      "source": "Department of Statistics Malaysia, Graduates Statistics 2025",
+      "source_date": "2026-12-18",
+      "url": "https://www.dosm.gov.my/portal-main/release-content/graduates-statistics-2025"
+    },
+    {
+      "tag": {"en": "Wages and jobs", "bm": "Gaji dan pekerjaan"},
+      "title": {"en": "ILO: farm wages are 38% below the typical wage, and most farm work is informal", "bm": "ILO: gaji pertanian 38% lebih rendah daripada gaji biasa, dan kebanyakan kerja ladang tidak formal"},
+      "summary": {
+        "en": "A new ILO study finds 915.7 million people worked in agriculture in 2023, about a quarter of all jobs worldwide. In the three regions studied, the median farm wage was 38% below the economy-wide median, even after adjusting for hours and prices, and more than nine in ten farm workers globally are in informal jobs. The ILO calls for higher farm productivity with gains shared fairly, more local processing of crops, and stronger minimum wages.",
+        "bm": "Kajian baharu ILO mendapati 915.7 juta orang bekerja dalam pertanian pada 2023, kira-kira satu perempat daripada semua pekerjaan di dunia. Di tiga rantau yang dikaji, gaji median pertanian 38% lebih rendah daripada median keseluruhan ekonomi, walaupun selepas diselaraskan mengikut jam dan harga, dan lebih sembilan daripada sepuluh pekerja ladang di seluruh dunia berada dalam pekerjaan tidak formal. ILO menyeru produktiviti pertanian ditingkatkan dengan manfaat dikongsi secara adil, lebih banyak pemprosesan hasil tanaman di dalam negara, dan gaji minimum yang lebih kukuh."
+      },
+      "why": {
+        "en": "Firms that buy from farms or run plantations gain from adding value close to the source. Processing locally creates better-paid jobs and steadier supply.",
+        "bm": "Firma yang membeli daripada ladang atau mengusahakan perladangan mendapat manfaat dengan menambah nilai dekat dengan sumber. Pemprosesan tempatan mewujudkan kerja bergaji lebih baik dan bekalan yang lebih stabil."
+      },
+      "source": "International Labour Organization",
+      "source_date": "2026-12-14",
+      "url": "https://www.ilo.org/resource/news/agricultural-workers-face-significant-gaps-labour-income-and-working"
+    },
+    {
+      "tag": {"en": "Management practices", "bm": "Amalan pengurusan"},
+      "title": {"en": "About 90% of firms in major four-day week trials kept the schedule", "bm": "Kira-kira 90% firma dalam percubaan besar minggu kerja empat hari kekal dengan jadual itu"},
+      "summary": {
+        "en": "Boston College economist Juliet Schor, who studied the trials run with the nonprofit 4 Day Week Global, says about 90% of firms that started at least a year earlier were still on a four-day week, though she notes the figure may be a little high. Fortune also points to a 2023 review of 31 studies that found mostly better morale, job satisfaction and staff retention, but no clear answer on productivity. Few firms outside the trials have tried it: in the UK, 253 employers were accredited as of January 2026.",
+        "bm": "Ahli ekonomi Boston College, Juliet Schor, yang mengkaji percubaan bersama badan bukan untung 4 Day Week Global, berkata kira-kira 90% firma yang bermula sekurang-kurangnya setahun lebih awal masih mengamalkan minggu kerja empat hari, walaupun beliau mengakui angka itu mungkin sedikit tinggi. Fortune turut merujuk kajian semula 2023 terhadap 31 kajian yang kebanyakannya mendapati semangat kerja, kepuasan kerja dan pengekalan staf lebih baik, tetapi tiada jawapan jelas tentang produktiviti. Tidak banyak firma di luar percubaan ini mencubanya: di UK, 253 majikan diiktiraf setakat Januari 2026."
+      },
+      "why": {
+        "en": "Shorter weeks seem to help keep staff, but the productivity case is still open. If you try one, cut wasted meetings first and measure output from day one.",
+        "bm": "Minggu kerja lebih pendek nampaknya membantu mengekalkan staf, tetapi kesannya terhadap produktiviti masih belum jelas. Jika mahu mencuba, kurangkan mesyuarat yang membazir dahulu dan ukur output dari hari pertama."
+      },
+      "source": "Fortune",
+      "source_date": "2026-12-20",
+      "url": "https://fortune.com/2026/12/20/four-day-work-week-did-it-last/"
+    }
+  ]
+}

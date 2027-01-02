@@ -1,0 +1,59 @@
+{
+  "id": "2026-11",
+  "date": "2026-12-02",
+  "label": {"en": "November 2026", "bm": "November 2026"},
+  "title": {"en": "Asia keeps growing, the US speeds up, Malaysia's factories lead", "bm": "Asia terus berkembang, AS memecut, kilang Malaysia mendahului"},
+  "intro": {
+    "en": "The official productivity releases from the past month, in one place. Figures are as published; we link every source.",
+    "bm": "Keluaran rasmi produktiviti bulan lepas, di satu tempat. Angka seperti yang diterbitkan; setiap sumber kami pautkan."
+  },
+  "releases": [
+    {
+      "publisher": "US Bureau of Labor Statistics",
+      "name": {"en": "Productivity and Costs, Q3 2026 (preliminary)", "bm": "Produktiviti dan Kos, S3 2026 (awal)"},
+      "released": "2026-11-05",
+      "url": "https://www.bls.gov/news.release/prod2.nr0.htm",
+      "figures": [
+        {"label": {"en": "Nonfarm business productivity, annual rate", "bm": "Produktiviti perniagaan bukan ladang, kadar tahunan"}, "value": "+3.6%"},
+        {"label": {"en": "Change on a year earlier", "bm": "Perubahan berbanding tahun lepas"}, "value": "+2.1%"},
+        {"label": {"en": "Unit labour costs, annual rate", "bm": "Kos buruh seunit, kadar tahunan"}, "value": "−0.7%"},
+        {"label": {"en": "Labour share of output", "bm": "Bahagian buruh dalam output"}, "value": "53.0%"}
+      ],
+      "note": {"en": "Labour share is the lowest since the series began in 1947. Revised figures due 8 December 2026.", "bm": "Bahagian buruh paling rendah sejak siri bermula pada 1947. Angka semakan dijangka 8 Disember 2026."}
+    },
+    {
+      "publisher": "Department of Statistics Malaysia (DOSM)",
+      "name": {"en": "Labour Productivity, Q3 2026", "bm": "Produktiviti Buruh, S3 2026"},
+      "released": "2026-11-24",
+      "url": "https://www.bernama.com/en/general/news.php?id=2638663",
+      "url_label": {"en": "Report by BERNAMA", "bm": "Laporan BERNAMA"},
+      "figures": [
+        {"label": {"en": "Value added per hour worked", "bm": "Nilai ditambah sejam bekerja"}, "value": "RM48.20 (+4.4%)"},
+        {"label": {"en": "Value added per employed person", "bm": "Nilai ditambah setiap pekerja"}, "value": "RM27,788 (+4.2%)"},
+        {"label": {"en": "Employment", "bm": "Guna tenaga"}, "value": "16.8 million (+1.2%)"},
+        {"label": {"en": "Manufacturing, per hour", "bm": "Pembuatan, sejam"}, "value": "+6.9%"},
+        {"label": {"en": "Services, per hour", "bm": "Perkhidmatan, sejam"}, "value": "+4.2%"}
+      ],
+      "note": {"en": "Changes are year on year. Mining was the only sector to fall (−5.0%).", "bm": "Perubahan tahun ke tahun. Perlombongan satu-satunya sektor yang turun (−5.0%)."}
+    },
+    {
+      "publisher": "Asian Productivity Organization (APO)",
+      "name": {"en": "APO Productivity Databook 2026", "bm": "APO Productivity Databook 2026"},
+      "released": "2026-10-07",
+      "url": "https://www.apo-tokyo.org/publications/apo-productivity-databook-2026/",
+      "figures": [
+        {"label": {"en": "APO members, labour productivity per hour, 2019–2024", "bm": "Ahli APO, produktiviti buruh sejam, 2019–2024"}, "value": "+2.5% a year"},
+        {"label": {"en": "Same measure, 2015–2019", "bm": "Ukuran sama, 2015–2019"}, "value": "+2.9% a year"},
+        {"label": {"en": "Asia28, labour productivity per hour, 2019–2024", "bm": "Asia28, produktiviti buruh sejam, 2019–2024"}, "value": "+3.7% a year"},
+        {"label": {"en": "Capital's share of Asia28 growth, 2000–2024", "bm": "Bahagian modal dalam pertumbuhan Asia28, 2000–2024"}, "value": "57%"}
+      ],
+      "note": {"en": "Released in October; included here as the first edition. Growth is still driven mostly by investment in capital rather than efficiency (TFP growth 1.0% a year).", "bm": "Diterbitkan pada Oktober; dimasukkan di sini sebagai edisi pertama. Pertumbuhan masih didorong terutamanya oleh pelaburan modal, bukan kecekapan (pertumbuhan TFP 1.0% setahun)."}
+    }
+  ],
+  "coming": [
+    {"date": "2026-12-08", "what": {"en": "US BLS: Productivity and Costs, Q3 2026 (revised)", "bm": "US BLS: Produktiviti dan Kos, S3 2026 (semakan)"}}
+  ],
+  "also": [
+    {"publisher": "OECD", "name": {"en": "OECD Compendium of Productivity Indicators 2026", "bm": "OECD Compendium of Productivity Indicators 2026"}, "url": "https://www.oecd.org/en/publications/oecd-compendium-of-productivity-indicators-2026_734a5e68-en.html", "note": {"en": "The yearly reference for productivity across OECD countries, by industry, firm size and region.", "bm": "Rujukan tahunan produktiviti negara OECD, mengikut industri, saiz firma dan wilayah."}}
+  ]
+}
